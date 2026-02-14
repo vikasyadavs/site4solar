@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-XXXXXXX');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Calculate your potential solar savings with our Australian Solar ROI Calculator. Estimate payback periods and rebate values for your postcode.">
+    <title>Solar Savings Calculator | Site4Solar</title>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Solar Savings Calculator | Site4Solar">
+    <meta property="og:description"
+        content="Calculate your potential solar savings with our Australian Solar ROI Calculator.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://site4solar.com.au/pages/calculator.html">
+    <meta property="og:image" content="https://site4solar.com.au/assets/images/hero-bg.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Internal Styles -->
+    <style>
+        /* =========================================
+           RESET & CORE VARIABLES
+           ========================================= */
+        :root {
+            /* Palette */
+            --primary: #10b981;
+            /* Emerald */
+            --primary-dark: #059669;
+            --secondary: #3b82f6;
+            /* Royal Blue */
+            --secondary-dark: #2563eb;
+            --accent: #f59e0b;
+
+            --bg-body: #f8fafc;
+            --bg-surface: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+
+            /* Spacing */
+            --container-padding: 1.5rem;
+            --max-width: 1200px;
+
+            /* Radius */
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+
+            /* Shadows */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.2s;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            line-height: 1.2;
+            color: var(--text-main);
+        }
+
+        /* =========================================
+           LAYOUT UTILITIES
+           ========================================= */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--container-padding);
+        }
+
+        .grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .justify-between {
+            justify-content: space-between;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* =========================================
+           COMPONENTS
+           ========================================= */
+        /* Buttons */
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .button-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.3);
+        }
+
+        .button-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px -1px rgba(16, 185, 129, 0.4);
+        }
+
+        .button-secondary {
+            background: white;
+            color: var(--text-main);
+            border: 1px solid var(--border);
+        }
+
+        .button-secondary:hover {
+            background: #f1f5f9;
+        }
+
+        .button-full {
+            width: 100%;
+        }
+
+        /* Inputs */
+        input,
+        select {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            font-size: 1rem;
+            font-family: inherit;
+            background-color: #fafafa;
+            transition: border-color 0.2s;
+        }
+
+        input:focus,
+        select:focus {
+            outline: none;
+            border-color: var(--secondary);
+            background-color: white;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-main);
+            font-size: 0.95rem;
+        }
+
+        /* Header */
+        .site-header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+            padding: 1rem 0;
+        }
+
+        .logo-flex {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--text-main);
+        }
+
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+
+        .desktop-nav {
+            display: none;
+        }
+
+        .mobile-menu-btn {
+            display: block;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Calculator Specific */
+        .calculator-section {
+            background: linear-gradient(135deg, #f0fdf4 0%, #e0f2fe 100%);
+            min-height: 85vh;
+            padding: 3rem 0;
+        }
+
+        .calculator-wrapper {
+            background: white;
+            max-width: 650px;
+            margin: 0 auto;
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border-top: 6px solid var(--primary);
+        }
+
+        /* Progress Bar */
+        .progress-bar-container {
+            margin-bottom: 2rem;
+        }
+
+        .progress-bar {
+            background: #e2e8f0;
+            height: 8px;
+            border-radius: 4px;
+            position: relative;
+            margin: 1.5rem 0;
+        }
+
+        .progress-fill {
+            background: var(--primary);
+            height: 100%;
+            border-radius: 4px;
+            width: 33%;
+            transition: width 0.3s ease;
+        }
+
+        .steps-indicator {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            top: -14px;
+        }
+
+        .step-dot {
+            width: 20px;
+            height: 20px;
+            background: white;
+            border: 3px solid #cbd5e1;
+            border-radius: 50%;
+            transition: all 0.3s;
+        }
+
+        .step-dot.active {
+            background: var(--primary);
+            border-color: var(--primary);
+            transform: scale(1.2);
+            box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+        }
+
+        /* Radio Group */
+        .radio-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .radio-option {
+            flex: 1;
+            min-width: 140px;
+            position: relative;
+        }
+
+        .radio-option input {
+            display: none;
+        }
+
+        .radio-option label {
+            display: block;
+            padding: 1rem;
+            background: white;
+            border: 2px solid var(--border);
+            border-radius: var(--radius-md);
+            text-align: center;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .radio-option input:checked+label {
+            border-color: var(--primary);
+            background: #ecfdf5;
+            color: var(--primary-dark);
+        }
+
+        .calc-step {
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .calc-step.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .nav-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 2rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+        }
+
+        /* Result Box */
+        .result-box {
+            background: #ecfdf5;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            margin: 0 auto 1.5rem;
+            text-align: center;
+            border: 1px solid #6ee7b7;
+        }
+
+        .savings-value {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            line-height: 1;
+            margin: 0.5rem 0;
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 4rem 0 2rem;
+        }
+
+        .site-footer h3,
+        .site-footer h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+
+        /* =========================================
+           MEDIA QUERIES
+           ========================================= */
+        @media (min-width: 768px) {
+            .grid-4 {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+
+            .desktop-nav {
+                display: flex;
+                gap: 1.5rem;
+                align-items: center;
+                font-weight: 500;
+                color: var(--text-muted);
+            }
+
+            .mobile-menu-btn {
+                display: none;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .grid-4 {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <header class="site-header">
+        <div class="container flex items-center justify-between">
+            <a href="../index.html" class="logo-flex">
+                <img src="../assets/images/logo.png" alt="Site4Solar Logo" class="logo-img">
+                Site4Solar
+            </a>
+            <button class="mobile-menu-btn">☰</button>
+            <nav class="desktop-nav">
+                <a href="about.html">About</a>
+                <a href="how-it-works.html">How it Works</a>
+                <a href="calculator.html" style="color: var(--primary);">Calculator</a>
+                <a href="../index.html#pricing">Pricing</a>
+                <a href="blog/index.html">Blog</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+                <a href="tel:1800123456" class="button button-primary">Call 1800 123 456</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="calculator-section">
+            <div class="container">
+                <div class="calculator-wrapper">
+                    <h1 class="text-center" style="font-size: 2rem; margin-bottom: 0.5rem; font-weight: 800;">Start Your
+                        Savings Assessment</h1>
+                    <p class="text-center" style="color: var(--text-muted); margin-bottom: 2rem;">Estimate your solar
+                        ROI in 3 simple steps.</p>
+
+                    <div class="progress-bar-container">
+                        <div class="text-center"
+                            style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 5px;">
+                            Step <span id="current-step-num" style="font-weight: 700; color: var(--primary);">1</span>
+                            of 3
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                            <div class="steps-indicator">
+                                <div class="step-dot active"></div>
+                                <div class="step-dot"></div>
+                                <div class="step-dot"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="solar-calculator" onsubmit="return false;">
+                        <!-- Step 1 -->
+                        <div class="calc-step active" id="step-1">
+                            <div style="margin-bottom: 1.5rem;">
+                                <label for="postcode">Your Postcode</label>
+                                <input type="number" id="postcode" placeholder="e.g. 2000" required>
+                            </div>
+                            <div style="margin-bottom: 2rem;">
+                                <label>Quarterly Electricity Bill ($)</label>
+                                <div class="radio-group">
+                                    <div class="radio-option">
+                                        <input type="radio" name="bill" id="bill-low" value="300">
+                                        <label for="bill-low">$300 - $500</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" name="bill" id="bill-med" value="600" checked>
+                                        <label for="bill-med">$500 - $800</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" name="bill" id="bill-high" value="1000">
+                                        <label for="bill-high">$800+</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="nav-buttons" style="justify-content: flex-end;">
+                                <button type="button" class="button button-primary" onclick="nextStep(2)">Next Step
+                                    ➜</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="calc-step" id="step-2">
+                            <div style="margin-bottom: 1.5rem;">
+                                <label>Roof Shading</label>
+                                <select id="shading">
+                                    <option value="none">No Shade (Full Sun)</option>
+                                    <option value="partial">Partial Shade (Morning/Afternoon)</option>
+                                    <option value="heavy">Heavy Shade (Trees/Buildings)</option>
+                                </select>
+                            </div>
+                            <div style="margin-bottom: 2rem;">
+                                <label>Daytime Usage</label>
+                                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.5rem;">Is
+                                    someone home during the day?</p>
+                                <div class="radio-group">
+                                    <div class="radio-option">
+                                        <input type="radio" name="daytime" id="day-yes" value="high" checked>
+                                        <label for="day-yes">Yes</label>
+                                    </div>
+                                    <div class="radio-option">
+                                        <input type="radio" name="daytime" id="day-no" value="low">
+                                        <label for="day-no">No</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="nav-buttons">
+                                <button type="button" class="button button-secondary" onclick="prevStep(1)">⬅
+                                    Back</button>
+                                <button type="button" class="button button-primary" onclick="nextStep(3)">Calculate
+                                    ➜</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="calc-step" id="step-3">
+                            <h3 class="text-center" style="margin-bottom: 1rem; color: var(--text-main);">Your Estimated
+                                Savings</h3>
+                            <div class="result-box">
+                                <p style="margin-bottom: 0.5rem; font-weight: 600; color: #065f46;">Potential Annual
+                                    Savings</p>
+                                <div class="savings-value">$<span id="savings-amount">1,200</span></div>
+                                <p style="margin: 0; color: #047857;">Estimated Payback Period: <span id="payback-years"
+                                        style="font-weight: 700;">3.5</span> Years</p>
+                            </div>
+                            <p class="text-center" style="margin-bottom: 1.5rem; color: var(--text-muted);">Get a
+                                confirmed quote from a local installer to verify these numbers.</p>
+                            <div class="nav-buttons">
+                                <button type="button" class="button button-secondary" onclick="prevStep(2)">⬅
+                                    Edit</button>
+                                <a href="get-quote.html" class="button button-primary button-full"
+                                    style="max-width: 250px;">Get Official Quote</a>
+                            </div>
+                        </div>
+                    </form>
+
+                    <p class="text-center" style="font-size: 0.8rem; color: var(--text-muted); margin-top: 2rem;">
+                        DISCLAIMER: This calculator provides an estimate based on average solar production data. Actual
+                        savings will vary based on your specific roof, location and usage.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="grid grid-4" style="margin-bottom: 3rem;">
+                <div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">Site4Solar</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">Australia's independent voice for solar
+                        & battery comparisons.</p>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Discover</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../index.html">Home</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="about.html">About Us</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="installer-network.html">Installer Network</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Tools</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="calculator.html">Savings Calculator</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="get-quote.html">Get 3 Free Quotes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Legal</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../legal/privacy.html">Privacy Policy</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="../legal/terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center" style="border-top: 1px solid #334155; padding-top: 2rem; font-size: 0.875rem;">
+                &copy; 2026 Site4Solar. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Logic -->
+    <script>
+        function nextStep(step) {
+            document.querySelectorAll('.calc-step').forEach(el => el.classList.remove('active'));
+            document.getElementById('step-' + step).classList.add('active');
+
+            const progress = (step === 1) ? '33%' : (step === 2) ? '66%' : '100%';
+            document.getElementById('progress-fill').style.width = progress;
+            document.getElementById('current-step-num').innerText = step;
+
+            const dots = document.querySelectorAll('.step-dot');
+            dots.forEach((dot, idx) => {
+                if (idx < step) dot.classList.add('active');
+                else dot.classList.remove('active');
+            });
+
+            if (step === 3) calculateSavings();
+        }
+
+        function prevStep(step) {
+            nextStep(step);
+        }
+
+        function calculateSavings() {
+            const bill = document.querySelector('input[name="bill"]:checked').value;
+            const shading = document.getElementById('shading').value;
+            let savings = parseInt(bill) * 4 * 0.7; // Crude formula
+            if (shading === 'partial') savings *= 0.8;
+            if (shading === 'heavy') savings *= 0.6;
+            document.getElementById('savings-amount').innerText = Math.round(savings).toLocaleString();
+        }
+    </script>
+    <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/tracking.js" defer></script>
+</body>
+
+</html>

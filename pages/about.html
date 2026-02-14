@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-XXXXXXX');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Learn about Site4Solar, Australia's trusted solar and battery comparison platform. We help households understand pricing, rebates, and find accredited installers.">
+    <title>About Us | Site4Solar</title>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="About Us | Site4Solar">
+    <meta property="og:description"
+        content="Learn about Site4Solar, Australia's trusted solar and battery comparison platform.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://site4solar.com.au/pages/about.html">
+    <meta property="og:image" content="https://site4solar.com.au/assets/images/hero-bg.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Internal Styles -->
+    <style>
+        /* =========================================
+           RESET & CORE VARIABLES
+           ========================================= */
+        :root {
+            /* Palette */
+            --primary: #10b981;
+            /* Emerald */
+            --primary-dark: #059669;
+            --secondary: #3b82f6;
+            /* Royal Blue */
+            --secondary-dark: #2563eb;
+            --secondary-light: #eff6ff;
+            --accent: #f59e0b;
+
+            --bg-body: #f8fafc;
+            --bg-surface: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+
+            /* Spacing */
+            --container-padding: 1.5rem;
+            --max-width: 1200px;
+
+            /* Radius */
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+
+            /* Shadows */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.2s;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            line-height: 1.2;
+            color: var(--text-main);
+        }
+
+        /* =========================================
+           LAYOUT UTILITIES
+           ========================================= */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--container-padding);
+        }
+
+        .grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .justify-between {
+            justify-content: space-between;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .section-padding {
+            padding: 4rem 0;
+        }
+
+        /* =========================================
+           COMPONENTS
+           ========================================= */
+        /* Buttons */
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .button-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.3);
+        }
+
+        .button-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px -1px rgba(16, 185, 129, 0.4);
+        }
+
+        .button-secondary {
+            background: white;
+            color: var(--secondary);
+            border: 1px solid var(--secondary);
+        }
+
+        .button-secondary:hover {
+            background: var(--secondary-light);
+        }
+
+        .button-large {
+            padding: 1rem 2rem;
+            font-size: 1.125rem;
+            border-radius: var(--radius-full);
+        }
+
+        /* Header */
+        .site-header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+            padding: 1rem 0;
+        }
+
+        .logo-flex {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--text-main);
+        }
+
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+
+        /* About Specific */
+        .hero-about {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../assets/images/hero-bg.png');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 6rem 0;
+            position: relative;
+        }
+
+        .hero-about h1 {
+            color: white;
+            margin-bottom: 1.5rem;
+            font-size: 2.5rem;
+            font-weight: 800;
+        }
+
+        .hero-about p {
+            font-size: 1.25rem;
+            opacity: 0.95;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+
+        .purpose-image {
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        /* Comparison Grid */
+        .do-column,
+        .dont-column {
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-md);
+        }
+
+        .do-column {
+            background: #ecfdf5;
+            border: 1px solid #10b981;
+        }
+
+        .dont-column {
+            background: #fef2f2;
+            border: 1px solid #ef4444;
+        }
+
+        .do-column h3 {
+            color: #047857;
+            margin-bottom: 1rem;
+        }
+
+        .dont-column h3 {
+            color: #b91c1c;
+            margin-bottom: 1rem;
+        }
+
+        .do-column li,
+        .dont-column li {
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+            border: 1px solid var(--border);
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .transparency-box {
+            background: white;
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border-left: 6px solid var(--secondary);
+        }
+
+        .transparency-box p {
+            margin-bottom: 1rem;
+        }
+
+        .desktop-nav {
+            display: none;
+        }
+
+        .mobile-menu-btn {
+            display: block;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 4rem 0 2rem;
+        }
+
+        .site-footer h3,
+        .site-footer h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+
+        /* =========================================
+           MEDIA QUERIES
+           ========================================= */
+        @media (min-width: 768px) {
+            .grid-2 {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 3rem;
+                align-items: center;
+            }
+
+            .grid-4 {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+
+            .desktop-nav {
+                display: flex;
+                gap: 1.5rem;
+                align-items: center;
+                font-weight: 500;
+                color: var(--text-muted);
+            }
+
+            .mobile-menu-btn {
+                display: none;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .grid-4 {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .container {
+                padding: 0 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <header class="site-header">
+        <div class="container flex items-center justify-between">
+            <a href="../index.html" class="logo-flex">
+                <img src="../assets/images/logo.png" alt="Site4Solar Logo" class="logo-img">
+                Site4Solar
+            </a>
+            <button class="mobile-menu-btn">☰</button>
+            <nav class="desktop-nav">
+                <a href="about.html" style="color: var(--primary);">About</a>
+                <a href="how-it-works.html">How it Works</a>
+                <a href="calculator.html">Calculator</a>
+                <a href="../index.html#pricing">Pricing</a>
+                <a href="blog/index.html">Blog</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+                <a href="tel:1800123456" class="button button-primary">Call 1800 123 456</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-about">
+            <div class="container">
+                <h1>Australia's Solar & Battery Comparison Platform</h1>
+                <p>Helping Australian households understand solar pricing, rebates, and installer choices — without
+                    pressure.</p>
+                <a href="how-it-works.html" class="button button-primary button-large">See How It Works</a>
+            </div>
+        </section>
+
+        <!-- Our Purpose -->
+        <section class="section-padding" style="background: white;">
+            <div class="container grid-2">
+                <div class="image-block">
+                    <img src="../assets/images/installer.png" alt="Trusted Installer" class="purpose-image">
+                </div>
+                <div class="content-block">
+                    <h2 style="font-size: 2rem; margin-bottom: 1.5rem; font-weight: 700;">Why We Built This Platform
+                    </h2>
+                    <p style="margin-bottom: 1.5rem; color: var(--text-muted);">The solar industry can be confusing.
+                        With fluctuating pricing, complex rebate structures, and conflicting promises from installers,
+                        it’s hard to know who to trust.</p>
+                    <p style="color: var(--text-muted);">We built Site4Solar to provide clear, rebate-checked designs
+                        and connect you with CEC-accredited installers who meet strict quality standards.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Grid -->
+        <section class="section-padding" style="background: var(--bg-body);">
+            <div class="container">
+                <h2 class="text-center" style="margin-bottom: 3rem; font-size: 2rem; font-weight: 700;">Transparency
+                    First</h2>
+                <div class="grid-2">
+                    <div class="do-column">
+                        <h3>✅ What We DO</h3>
+                        <ul>
+                            <li><span>•</span> Compare solar & battery options</li>
+                            <li><span>•</span> Check rebate eligibility</li>
+                            <li><span>•</span> Match users with local installers</li>
+                            <li><span>•</span> Verify CEC accreditations</li>
+                        </ul>
+                    </div>
+                    <div class="dont-column">
+                        <h3>❌ What We DON'T</h3>
+                        <ul>
+                            <li><span>•</span> Install solar ourselves (We are impartial)</li>
+                            <li><span>•</span> Lock you into one installer</li>
+                            <li><span>•</span> Push you to buy on first call</li>
+                            <li><span>•</span> Hide fees or added costs</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Australia Wide Focus -->
+        <section class="section-padding" style="background: white;">
+            <div class="container">
+                <h2 class="text-center" style="margin-bottom: 3rem; font-size: 2rem; font-weight: 700;">Built for
+                    Australia</h2>
+                <div class="grid-4">
+                    <div class="feature-card">
+                        <span class="feature-icon">🇦🇺</span>
+                        <h3 style="margin-bottom: 0.5rem; font-weight: 700;">National Coverage</h3>
+                        <p style="color: var(--text-muted);">Works across all states & territories.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">💰</span>
+                        <h3 style="margin-bottom: 0.5rem; font-weight: 700;">Rebate Optimized</h3>
+                        <p style="color: var(--text-muted);">Designed around Australian rebate rules (STCs).</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">⚡</span>
+                        <h3 style="margin-bottom: 0.5rem; font-weight: 700;">Grid Aware</h3>
+                        <p style="color: var(--text-muted);">Aware of DNSP export limits in your area.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🏠</span>
+                        <h3 style="margin-bottom: 0.5rem; font-weight: 700;">Local Roofs</h3>
+                        <p style="color: var(--text-muted);">Tailored for Australian roof types and conditions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transparency Promise -->
+        <section class="section-padding" style="background: var(--bg-body);">
+            <div class="container" style="max-width: 900px;">
+                <h2 class="text-center" style="margin-bottom: 3rem; font-size: 2rem; font-weight: 700;">Our Promise</h2>
+                <div class="transparency-box">
+                    <p><strong>No guaranteed savings claims.</strong> We simulate potential savings based on average
+                        data, but we don't promise what we can't control (like weather or usage habits).</p>
+                    <p><strong>No unrealistic bill-zero promises.</strong> Solar reduces bills significanty, but 'zero
+                        bills' require specific large system configurations and habits.</p>
+                    <p><strong>Clear explanation of limits.</strong> We explain export limits and system constraints
+                        upfront so there are no surprises.</p>
+                    <p><strong>Honest assessment.</strong> If solar is not suitable for your specific roof or shading
+                        situation, we will say so.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="section-padding" style="background: white; text-align: center;">
+            <div class="container">
+                <h2 style="font-size: 2rem; margin-bottom: 2rem; font-weight: 700;">Want to See If Solar Makes Sense for
+                    You?</h2>
+                <div class="flex" style="justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                    <a href="tel:1800123456" class="button button-secondary button-large">Call 1800 123 456</a>
+                    <a href="../index.html#hero-quote-form" class="button button-primary button-large">Check Your
+                        Suburb</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="grid grid-4" style="margin-bottom: 3rem;">
+                <div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">Site4Solar</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">Australia's independent voice for solar
+                        & battery comparisons.</p>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Discover</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../index.html">Home</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="about.html">About Us</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="installer-network.html">Installer Network</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Tools</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="calculator.html">Savings Calculator</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="get-quote.html">Get 3 Free Quotes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Legal</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../legal/privacy.html">Privacy Policy</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="../legal/terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center" style="border-top: 1px solid #334155; padding-top: 2rem; font-size: 0.875rem;">
+                &copy; 2026 Site4Solar. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/tracking.js" defer></script>
+</body>
+
+</html>

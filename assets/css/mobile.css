@@ -1,0 +1,11 @@
+/* Mobile Specific Styles */
+/* Most mobile styles are handled in main.css via Mobile First approach. */
+/* This file is reserved for specific mobile-only overrides or fixes if needed. */
+
+@media (max-width: 767px) {
+
+    /* Example: Helper to ensure full width on small screens if not already */
+    .mobile-full-width {
+        width: 100% !important;
+    }
+}

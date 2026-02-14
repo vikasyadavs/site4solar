@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-XXXXXXX');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Is a solar battery worth the cost in 2026? We analyze payback periods, blackouts, and tariffs.">
+    <title>Is a Battery Worth It in Your Suburb? | Site4Solar</title>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Is a Battery Worth It in Your Suburb?">
+    <meta property="og:description" content="Is a solar battery worth the cost in 2026?">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://site4solar.com.au/blog/is-battery-worth-it.html">
+    <meta property="og:image" content="https://site4solar.com.au/assets/images/battery.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Internal Styles -->
+    <style>
+        /* =========================================
+           RESET & CORE VARIABLES
+           ========================================= */
+        :root {
+            /* Palette */
+            --primary: #10b981;
+            /* Emerald */
+            --primary-dark: #059669;
+            --secondary: #3b82f6;
+            /* Royal Blue */
+            --secondary-dark: #2563eb;
+            --accent: #f59e0b;
+
+            --bg-body: #f8fafc;
+            --bg-surface: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+
+            /* Spacing */
+            --container-padding: 1.5rem;
+            --max-width: 1200px;
+
+            /* Radius */
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+
+            /* Shadows */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.2s;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            line-height: 1.2;
+            color: var(--text-main);
+        }
+
+        /* =========================================
+           LAYOUT UTILITIES
+           ========================================= */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--container-padding);
+        }
+
+        .grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .justify-between {
+            justify-content: space-between;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* =========================================
+           COMPONENTS
+           ========================================= */
+        /* Buttons */
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .button-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.3);
+        }
+
+        .button-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px -1px rgba(16, 185, 129, 0.4);
+        }
+
+        .button-large {
+            padding: 1rem 2rem;
+            font-size: 1.125rem;
+            border-radius: var(--radius-full);
+        }
+
+        /* Header */
+        .site-header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+            padding: 1rem 0;
+        }
+
+        .logo-flex {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--text-main);
+        }
+
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+
+        .desktop-nav {
+            display: none;
+        }
+
+        .mobile-menu-btn {
+            display: block;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Article Specific */
+        .article-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 4rem 1.5rem;
+        }
+
+        .breadcrumb {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .breadcrumb a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .meta-info {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 1.5rem;
+        }
+
+        .category-tag {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 4px 10px;
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+        }
+
+        .featured-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: var(--radius-lg);
+            margin-bottom: 3rem;
+            background-color: #f1f5f9;
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Article Body */
+        .article-body {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            color: var(--text-main);
+        }
+
+        .article-body h2 {
+            margin-top: 3rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+            font-size: 1.75rem;
+            font-weight: 800;
+        }
+
+        .article-body p {
+            margin-bottom: 1.5rem;
+        }
+
+        .article-body ul {
+            margin-bottom: 1.5rem;
+            padding-left: 1.5rem;
+            list-style: disc;
+        }
+
+        .article-body li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight-box {
+            background: #f0fdf4;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            border-left: 5px solid var(--primary);
+            margin: 2.5rem 0;
+            color: #065f46;
+        }
+
+        .highlight-box h3 {
+            color: #064e3b;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Author */
+        .author-box {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            margin-top: 4rem;
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+            border: 1px solid var(--border);
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            background: #e2e8f0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        /* Related */
+        .related-section {
+            margin-top: 4rem;
+            padding-top: 3rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .related-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
+            transition: all 0.2s;
+        }
+
+        .related-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary);
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 4rem 0 2rem;
+        }
+
+        .site-footer h3,
+        .site-footer h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+
+        /* =========================================
+           MEDIA QUERIES
+           ========================================= */
+        @media (min-width: 768px) {
+            .grid-4 {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+
+            .desktop-nav {
+                display: flex;
+                gap: 1.5rem;
+                align-items: center;
+                font-weight: 500;
+                color: var(--text-muted);
+            }
+
+            .mobile-menu-btn {
+                display: none;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .grid-4 {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <header class="site-header">
+        <div class="container flex items-center justify-between">
+            <a href="../../index.html" class="logo-flex">
+                <img src="../../assets/images/logo.png" alt="Site4Solar Logo" class="logo-img">
+                Site4Solar
+            </a>
+            <button class="mobile-menu-btn">☰</button>
+            <nav class="desktop-nav">
+                <a href="../about.html">About</a>
+                <a href="../how-it-works.html">How it Works</a>
+                <a href="../calculator.html">Calculator</a>
+                <a href="../../index.html#pricing">Pricing</a>
+                <a href="../blog/index.html" style="color: var(--primary);">Blog</a>
+                <a href="../faq.html">FAQ</a>
+                <a href="../contact.html">Contact</a>
+                <a href="tel:1800123456" class="button button-primary">Call 1800 123 456</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <article class="article-container">
+            <div class="breadcrumb">
+                <a href="../../index.html">Home</a> &gt; <a href="index.html">Blog</a> &gt; Is Battery Worth It?
+            </div>
+
+            <h1 style="font-size: 2.5rem; font-weight: 800; margin-bottom: 1rem;">Is a Battery Worth It in Your Suburb?
+            </h1>
+
+            <div class="meta-info">
+                <span class="category-tag">Battery</span>
+                <span>Jan 28, 2026</span>
+                <span>4 min read</span>
+            </div>
+
+            <img src="../../assets/images/battery.png" alt="Home Battery Storage System" class="featured-image">
+
+            <div class="article-body">
+                <p>Solar batteries are becoming increasingly popular in Australia, but do they pay for themselves? The
+                    answer isn't a simple "yes" or "no" — it depends heavily on your lifestyle, your location, and your
+                    energy tariff.</p>
+
+                <h2>When Does a Battery Make Sense?</h2>
+                <p>A battery is generally a good investment if:</p>
+                <ul>
+                    <li>You use a significant amount of electricity in the evening (cooking, AC, EV charging).</li>
+                    <li>You are on a Time-of-Use tariff where evening grid power is very expensive (e.g. 40c+ per kWh).
+                    </li>
+                    <li>You have a low export limit (e.g. 0kW or 3kW) meaning your excess solar is otherwise wasted.
+                    </li>
+                    <li>You experience frequent blackouts and value backup protection.</li>
+                </ul>
+
+                <div class="highlight-box">
+                    <h3>💡 ROI Reality Check</h3>
+                    <p style="margin-bottom:0;">Batteries still have a longer payback period than solar alone. While
+                        solar often pays back in 3-5
+                        years, a battery might take 7-10 years. However, for many, the independence and backup security
+                        are worth the premium.</p>
+                </div>
+
+                <h2>AC vs DC Coupling</h2>
+                <p>There are two main ways to connect a battery:</p>
+                <ul>
+                    <li><strong>DC Coupled:</strong> Connects directly to a hybrid inverter. More efficient for new
+                        systems.</li>
+                    <li><strong>AC Coupled:</strong> Has its own inverter and connects to your home's wiring. Ideal for
+                        retrofitting onto existing solar systems.</li>
+                </ul>
+
+                <h2>The Export Limit Factor</h2>
+                <p>In many suburbs, grid congestion has led DNSPs to limit exports to 5kW or even 0kW. If you are
+                    export-limited, a battery becomes much more valuable because it captures the energy you otherwise
+                    couldn't sell.</p>
+
+                <h2 style="margin-top: 3rem;">Conclusion</h2>
+                <p>Solar-first is still the best financial strategy. Install a good sized solar system now, and add a
+                    battery later if your evening usage warrants it.</p>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="../get-quote.html" class="button button-primary button-large">Get a Battery Quote</a>
+                </div>
+            </div>
+
+            <div class="author-box">
+                <div class="author-avatar">⚡</div>
+                <div>
+                    <strong style="display:block; margin-bottom: 0.25rem;">Written by Technical Team</strong>
+                    <p style="font-size: 0.9rem; margin:0; color:var(--text-muted);">Analyzing rigorous performance data
+                        from
+                        Australian battery installations.</p>
+                </div>
+            </div>
+
+            <div class="related-section">
+                <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem;">Related Articles</h3>
+                <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                    <div class="related-card">
+                        <h4 style="font-size:1.1rem; margin-top:0; margin-bottom: 0.5rem; font-weight: 700;">Solar
+                            Rebates NSW 2026</h4>
+                        <a href="solar-rebate-nsw-2026.html" style="color: var(--primary); font-weight: 600;">Read Guide
+                            →</a>
+                    </div>
+                    <div class="related-card">
+                        <h4 style="font-size:1.1rem; margin-top:0; margin-bottom: 0.5rem; font-weight: 700;">DNSP Rules
+                            Explained</h4>
+                        <a href="#" style="color: var(--primary); font-weight: 600;">Read Guide →</a>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="grid grid-4" style="margin-bottom: 3rem;">
+                <div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">Site4Solar</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">Australia's independent voice for solar
+                        & battery comparisons.</p>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Discover</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../../index.html">Home</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="../about.html">About Us</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="../installer-network.html">Installer Network</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Tools</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../calculator.html">Savings Calculator</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="../get-quote.html">Get 3 Free Quotes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Legal</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../../legal/privacy.html">Privacy Policy</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="../../legal/terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center" style="border-top: 1px solid #334155; padding-top: 2rem; font-size: 0.875rem;">
+                &copy; 2026 Site4Solar. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../../assets/js/main.js" defer></script>
+    <script src="../../assets/js/tracking.js" defer></script>
+</body>
+
+</html>

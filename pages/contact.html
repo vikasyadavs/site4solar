@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-XXXXXXX');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact Site4Solar. Whether you have questions about rebates or need help with a quote, our team is here to assist.">
+    <title>Contact Us | Site4Solar</title>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Contact Us | Site4Solar">
+    <meta property="og:description" content="Contact Site4Solar. Our team is here to assist.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://site4solar.com.au/pages/contact.html">
+    <meta property="og:image" content="https://site4solar.com.au/assets/images/hero-bg.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Internal Styles -->
+    <style>
+        /* =========================================
+           RESET & CORE VARIABLES
+           ========================================= */
+        :root {
+            /* Palette */
+            --primary: #10b981;
+            /* Emerald */
+            --primary-dark: #059669;
+            --secondary: #3b82f6;
+            /* Royal Blue */
+            --secondary-dark: #2563eb;
+            --accent: #f59e0b;
+
+            --bg-body: #f8fafc;
+            --bg-surface: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+
+            /* Spacing */
+            --container-padding: 1.5rem;
+            --max-width: 1200px;
+
+            /* Radius */
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+
+            /* Shadows */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.2s;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            line-height: 1.2;
+            color: var(--text-main);
+        }
+
+        /* =========================================
+           LAYOUT UTILITIES
+           ========================================= */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--container-padding);
+        }
+
+        .grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .justify-between {
+            justify-content: space-between;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* =========================================
+           COMPONENTS
+           ========================================= */
+        /* Buttons */
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .button-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.3);
+        }
+
+        .button-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px -1px rgba(16, 185, 129, 0.4);
+        }
+
+        .button-full {
+            width: 100%;
+        }
+
+        /* Inputs */
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            font-size: 1rem;
+            font-family: inherit;
+            background-color: #fafafa;
+            transition: border-color 0.2s;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--secondary);
+            background-color: white;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--text-main);
+            font-size: 0.95rem;
+        }
+
+        /* Header */
+        .site-header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+            padding: 1rem 0;
+        }
+
+        .logo-flex {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--text-main);
+        }
+
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+
+        .desktop-nav {
+            display: none;
+        }
+
+        .mobile-menu-btn {
+            display: block;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Contact Specific */
+        .page-header {
+            background: #f1f5f9;
+            padding: 4rem 0 3rem;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            margin-bottom: 1rem;
+            font-size: 2.5rem;
+            font-weight: 800;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border);
+        }
+
+        .contact-info-item {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .contact-info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            width: 50px;
+            height: 50px;
+            background: #ecfdf5;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+        }
+
+        /* Image Banner */
+        .banner-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 4rem 0 2rem;
+        }
+
+        .site-footer h3,
+        .site-footer h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+
+        /* =========================================
+           MEDIA QUERIES
+           ========================================= */
+        @media (min-width: 768px) {
+            .grid-4 {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+
+            .desktop-nav {
+                display: flex;
+                gap: 1.5rem;
+                align-items: center;
+                font-weight: 500;
+                color: var(--text-muted);
+            }
+
+            .mobile-menu-btn {
+                display: none;
+            }
+
+            .split-layout {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 2rem;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .grid-4 {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <header class="site-header">
+        <div class="container flex items-center justify-between">
+            <a href="../index.html" class="logo-flex">
+                <img src="../assets/images/logo.png" alt="Site4Solar Logo" class="logo-img">
+                Site4Solar
+            </a>
+            <button class="mobile-menu-btn">☰</button>
+            <nav class="desktop-nav">
+                <a href="about.html">About</a>
+                <a href="how-it-works.html">How it Works</a>
+                <a href="calculator.html">Calculator</a>
+                <a href="../index.html#pricing">Pricing</a>
+                <a href="blog/index.html">Blog</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html" style="color: var(--primary);">Contact</a>
+                <a href="tel:1800123456" class="button button-primary">Call 1800 123 456</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p style="color: var(--text-muted); font-size: 1.125rem;">We're here to help you start your solar
+                    journey.</p>
+            </div>
+        </section>
+
+        <section class="contact-section" style="padding: 4rem 0;">
+            <div class="container split-layout">
+                <!-- Left: Info -->
+                <div class="contact-card">
+                    <h2 style="margin-bottom: 1.5rem; font-weight: 700;">Get in Touch</h2>
+                    <p style="margin-bottom: 2rem; color: var(--text-muted);">Have a question about a quote, rebate, or
+                        installer? Our Australian support team is ready to answer.</p>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <span style="font-size: 0.9rem; color: var(--text-muted); display: block;">Phone Support
+                                (Mon-Fri)</span>
+                            <a href="tel:1800123456"
+                                style="font-size: 1.1rem; font-weight: 600; color: var(--text-main);">1800 123 456</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <span style="font-size: 0.9rem; color: var(--text-muted); display: block;">Email Us</span>
+                            <a href="mailto:support@site4solar.com.au"
+                                style="font-size: 1.1rem; font-weight: 600; color: var(--text-main);">support@site4solar.com.au</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <div class="contact-icon">🏢</div>
+                        <div>
+                            <span style="font-size: 0.9rem; color: var(--text-muted); display: block;">Head
+                                Office</span>
+                            <span style="font-size: 1.1rem; font-weight: 600; color: var(--text-main);">Sydney, NSW
+                                2000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Form -->
+                <div class="contact-card">
+                    <h3 style="margin-bottom: 1.5rem; color: var(--primary-dark); font-size: 1.5rem; font-weight: 700;">
+                        Send a Message</h3>
+                    <form action="/submit-contact" method="POST">
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="c-name">Name</label>
+                            <input type="text" id="c-name" name="name" required placeholder="Your Name">
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <label for="c-email">Email</label>
+                            <input type="email" id="c-email" name="email" required placeholder="Your Email">
+                        </div>
+                        <div style="margin-bottom: 2rem;">
+                            <label for="c-message">Message</label>
+                            <textarea id="c-message" name="message" rows="5" required
+                                placeholder="How can we help?"></textarea>
+                        </div>
+                        <button type="submit" class="button button-primary button-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Image Banner -->
+        <section style="padding: 0 0 4rem;">
+            <div class="container">
+                <img src="../assets/images/hero-bg.png" alt="Office or Solar House" class="banner-img">
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="grid grid-4" style="margin-bottom: 3rem;">
+                <div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">Site4Solar</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">Australia's independent voice for solar
+                        & battery comparisons.</p>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Discover</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../index.html">Home</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="about.html">About Us</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="installer-network.html">Installer Network</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Tools</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="calculator.html">Savings Calculator</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="get-quote.html">Get 3 Free Quotes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Legal</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../legal/privacy.html">Privacy Policy</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="../legal/terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center" style="border-top: 1px solid #334155; padding-top: 2rem; font-size: 0.875rem;">
+                &copy; 2026 Site4Solar. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/tracking.js" defer></script>
+</body>
+
+</html>

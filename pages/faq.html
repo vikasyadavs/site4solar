@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-XXXXXXX');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Common questions about solar rebates, export limits, STCs, and installation in Australia. Get clear answers before you buy.">
+    <title>Solar FAQs, Rebates & Export Limits (Australia) | Site4Solar</title>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Solar FAQs | Site4Solar">
+    <meta property="og:description"
+        content="Common questions about solar rebates, export limits, STCs, and installation in Australia.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://site4solar.com.au/pages/faq.html">
+    <meta property="og:image" content="https://site4solar.com.au/assets/images/hero-bg.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Internal Styles -->
+    <style>
+        /* =========================================
+           RESET & CORE VARIABLES
+           ========================================= */
+        :root {
+            /* Palette */
+            --primary: #10b981;
+            /* Emerald */
+            --primary-dark: #059669;
+            --secondary: #3b82f6;
+            /* Royal Blue */
+            --secondary-dark: #2563eb;
+            --accent: #f59e0b;
+
+            --bg-body: #f8fafc;
+            --bg-surface: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+
+            /* Spacing */
+            --container-padding: 1.5rem;
+            --max-width: 1200px;
+
+            /* Radius */
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+
+            /* Shadows */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.2s;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            line-height: 1.2;
+            color: var(--text-main);
+        }
+
+        /* =========================================
+           LAYOUT UTILITIES
+           ========================================= */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--container-padding);
+        }
+
+        .grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .justify-between {
+            justify-content: space-between;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .section-padding {
+            padding: 4rem 0;
+        }
+
+        /* =========================================
+           COMPONENTS
+           ========================================= */
+        /* Buttons */
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .button-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.3);
+        }
+
+        .button-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px -1px rgba(16, 185, 129, 0.4);
+        }
+
+        .button-large {
+            padding: 1rem 2rem;
+            font-size: 1.125rem;
+            border-radius: var(--radius-full);
+        }
+
+        .button-call {
+            background: rgba(59, 130, 246, 0.1);
+            color: var(--secondary-dark);
+        }
+
+        .button-call:hover {
+            background: rgba(59, 130, 246, 0.15);
+        }
+
+        /* Header */
+        .site-header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+            padding: 1rem 0;
+        }
+
+        .logo-flex {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--text-main);
+        }
+
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+
+        .desktop-nav {
+            display: none;
+        }
+
+        .mobile-menu-btn {
+            display: block;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* FAQ Specific */
+        .hero-bg {
+            background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+            padding: 6rem 0 3rem;
+            text-align: center;
+        }
+
+        /* TOC */
+        .toc-section {
+            position: sticky;
+            top: 80px;
+            z-index: 900;
+            background: white;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 2rem;
+        }
+
+        .toc-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        .toc-link {
+            padding: 0.5rem 1rem;
+            background: var(--bg-body);
+            border-radius: var(--radius-full);
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+        }
+
+        .toc-link:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+
+        /* Accordion */
+        .faq-group {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-group h2 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            font-size: 1.75rem;
+            color: var(--text-main);
+        }
+
+        details {
+            margin-bottom: 1rem;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.3s ease;
+        }
+
+        details[open] {
+            box-shadow: var(--shadow-md);
+            border-color: var(--primary);
+        }
+
+        summary {
+            padding: 1.25rem;
+            font-weight: 600;
+            cursor: pointer;
+            list-style: none;
+            position: relative;
+            padding-right: 3rem;
+            color: var(--text-main);
+            font-size: 1.1rem;
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        summary::after {
+            content: '+';
+            position: absolute;
+            right: 1.25rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+            color: var(--primary);
+            transition: transform 0.2s;
+        }
+
+        details[open] summary::after {
+            transform: translateY(-50%) rotate(45deg);
+        }
+
+        details[open] summary {
+            border-bottom: 1px solid var(--bg-body);
+            background-color: #f0fdf4;
+        }
+
+        .faq-content {
+            padding: 1.25rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        .faq-content strong {
+            color: var(--text-main);
+        }
+
+        /* Highlight Boxes inside FAQ */
+        .info-box {
+            background: #eff6ff;
+            padding: 1.25rem;
+            border-left: 4px solid var(--secondary);
+            border-radius: 4px;
+            margin: 1rem 0;
+            color: #1e40af;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(135deg, var(--secondary), var(--secondary-dark));
+            color: white;
+            text-align: center;
+            padding: 5rem 0;
+        }
+
+        .final-cta h2 {
+            color: white;
+            font-size: 2.25rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 4rem 0 2rem;
+        }
+
+        .site-footer h3,
+        .site-footer h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+
+        /* =========================================
+           MEDIA QUERIES
+           ========================================= */
+        @media (min-width: 768px) {
+            .grid-4 {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+
+            .desktop-nav {
+                display: flex;
+                gap: 1.5rem;
+                align-items: center;
+                font-weight: 500;
+                color: var(--text-muted);
+            }
+
+            .mobile-menu-btn {
+                display: none;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .grid-4 {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <header class="site-header">
+        <div class="container flex items-center justify-between">
+            <a href="../index.html" class="logo-flex">
+                <img src="../assets/images/logo.png" alt="Site4Solar Logo" class="logo-img">
+                Site4Solar
+            </a>
+            <button class="mobile-menu-btn">☰</button>
+            <nav class="desktop-nav">
+                <a href="about.html">About</a>
+                <a href="how-it-works.html">How it Works</a>
+                <a href="calculator.html">Calculator</a>
+                <a href="../index.html#pricing">Pricing</a>
+                <a href="blog/index.html">Blog</a>
+                <a href="faq.html" style="color: var(--primary);">FAQ</a>
+                <a href="contact.html">Contact</a>
+                <a href="tel:1800123456" class="button button-primary">Call 1800 123 456</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero-bg">
+            <div class="container">
+                <span
+                    style="background: #dbeafe; color: var(--secondary-dark); padding: 0.5rem 1rem; border-radius: var(--radius-full); font-weight: 600; font-size: 0.875rem; display: inline-block; margin-bottom: 1rem;">Knowledge
+                    Base</span>
+                <h1 style="margin-bottom: 1rem; font-size: 2.5rem; font-weight: 800;">Solar FAQs, Rebates & Export
+                    Limits</h1>
+                <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.125rem; color: var(--text-muted);">Solar
+                    Explained Simply — Clear Your Doubts Before You Buy.</p>
+                <div style="display: flex; justify-content: center; gap: 1rem;">
+                    <a href="contact.html" class="button button-call"
+                        style="background: var(--secondary); color: white;">Ask a Question</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOC -->
+        <div class="toc-section">
+            <div class="container">
+                <div class="toc-links">
+                    <span style="font-weight: 700; color: var(--text-main); padding: 0.5rem 0;">Jump to:</span>
+                    <a href="#rebates" class="toc-link">💰 Rebates</a>
+                    <a href="#export-limits" class="toc-link">⚡ Export Limits</a>
+                    <a href="#clipping" class="toc-link">✂️ Clipping</a>
+                    <a href="#installation" class="toc-link">🛠️ Installation</a>
+                    <a href="#batteries" class="toc-link">🔋 Batteries</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rebates -->
+        <section id="rebates" class="section-padding">
+            <div class="container faq-group">
+                <h2><span>💰</span> Solar Rebates (STC Explained)</h2>
+
+                <details>
+                    <summary>What solar rebate is available in Australia?</summary>
+                    <div class="faq-content">
+                        <p style="margin-bottom: 1rem;">Australia offers a federal solar rebate under the
+                            <strong>Small-scale Renewable Energy Scheme (STCs)</strong>.</p>
+                        <ul style="padding-left: 1.5rem; margin-bottom: 1rem; list-style: circle;">
+                            <li>Available nationwide (all states & territories).</li>
+                            <li>Applied upfront — your quote usually shows the "Net Price".</li>
+                            <li>Value depends on system size, location, and installation year.</li>
+                        </ul>
+                        <p>Most homes save between <strong>$1,500 and $3,000+</strong> upfront depending on the system
+                            size.</p>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Is the solar rebate guaranteed?</summary>
+                    <div class="faq-content">
+                        <p style="margin-bottom: 1rem;">Yes, provided you use Clean Energy Council (CEC) accredited
+                            panels, inverters, and installers.</p>
+                        <div class="info-box" style="background: #fff7ed; border-color: var(--accent); color: #9a3412;">
+                            ⚠ <strong>Note:</strong> The rebate value reduces slightly every year on January 1st until
+                            the scheme ends in 2030. Installing sooner locks in a higher rebate.
+                        </div>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Is there any rebate for batteries?</summary>
+                    <div class="faq-content">
+                        <p>❌ <strong>No federal battery rebate currently exists.</strong> The STC rebate typically
+                            applies only to the solar panel creation capacity, not storage.</p>
+                        <p style="margin-top: 1rem;">✅ <strong>State exceptions:</strong> Some states (like VIC or QLD)
+                            occasionally run battery subsidy programs. Ask your local installer about current
+                            opportunities.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Export Limits -->
+        <section id="export-limits" class="section-padding" style="background: #fafafa;">
+            <div class="container faq-group">
+                <h2><span>⚡</span> Export Limits (Critical)</h2>
+
+                <details>
+                    <summary>What are solar export limits?</summary>
+                    <div class="faq-content">
+                        <p style="margin-bottom: 1rem;">Export limits restrict how much <strong>unused</strong> solar
+                            energy you can send back to the electricity grid for a feed-in tariff.</p>
+                        <div class="info-box">
+                            <strong>Example:</strong> You might install an 8kW inverter, but your local network (DNSP)
+                            only allows a <strong>5kW export limit</strong>. This means if you generate 7kW and use 0kW
+                            at home, 5kW goes to the grid and 2kW is "clipped".
+                        </div>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Does export limit reduce my savings?</summary>
+                    <div class="faq-content">
+                        <p>❌ <strong>Rarely significantly.</strong></p>
+                        <p style="margin-top: 0.5rem;">Most of your solar savings come from
+                            <strong>self-consumption</strong> (using free solar power instead of buying expensive grid
+                            power). Feed-in tariffs are quite low (e.g., 5-8c/kWh), so losing a small amount of export
+                            doesn't hurt your ROI much.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Clipping -->
+        <section id="clipping" class="section-padding">
+            <div class="container faq-group">
+                <h2><span>✂️</span> Inverter Clipping</h2>
+                <details>
+                    <summary>What is "clipping"?</summary>
+                    <div class="faq-content">
+                        <p>Clipping occurs when your solar panels produce more power than your inverter (or export
+                            limit) can handle at that specific moment.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary>Is clipping bad?</summary>
+                    <div class="faq-content">
+                        <p>✅ <strong>No, it is normal and expected design.</strong></p>
+                        <p style="margin-top:0.5rem;">It usually only happens for a short peak window on the sunniest
+                            days. Oversizing your panels ensures you generate MORE power early in the morning and late
+                            in the afternoon, which outweighs the tiny midday loss.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Installation -->
+        <section id="installation" class="section-padding" style="background: #fafafa;">
+            <div class="container faq-group">
+                <h2><span>🛠️</span> Installation</h2>
+                <details>
+                    <summary>Does a double-storey house cost more?</summary>
+                    <div class="faq-content">
+                        <p>Often, yes. Installers may charge a small surcharge (e.g., $200-$500) because double-storey
+                            installations require additional safety equipment (scaffolding/harnesses).</p>
+                    </div>
+                </details>
+                <details>
+                    <summary>What roof types work with solar?</summary>
+                    <div class="faq-content">
+                        <p>Solar can be installed on almost all Australian roof types: Concrete/Terracotta Tiles, Metal
+                            (Colorbond), Tin, and Flat Roofs (using tilt frames).</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Batteries -->
+        <section id="batteries" class="section-padding">
+            <div class="container faq-group">
+                <h2><span>🔋</span> Batteries</h2>
+                <details>
+                    <summary>Should I add a battery now?</summary>
+                    <div class="faq-content">
+                        <p style="margin-bottom:0.5rem;">A battery typically makes financial sense if:</p>
+                        <ul style="padding-left: 1.5rem; list-style: disc;">
+                            <li>You use a lot of power at night.</li>
+                            <li>You have a very strict export limit.</li>
+                            <li>You need blackout protection.</li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="final-cta">
+            <div class="container">
+                <h2>Still Confused?</h2>
+                <p style="max-width: 700px; margin: 0 auto 2.5rem; opacity: 0.9; font-size: 1.125rem;">Solar is specific
+                    to your roof, suburb, and usage. Online guides can only tell you so much.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="tel:1800123456" class="button button-large"
+                        style="background: white; color: var(--secondary-dark);">Talk to an Expert</a>
+                    <a href="get-quote.html" class="button button-large button-primary"
+                        style="background: #10b981; color: white;">Get Free Quote</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="grid grid-4" style="margin-bottom: 3rem;">
+                <div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">Site4Solar</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">Australia's independent voice for solar
+                        & battery comparisons.</p>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Discover</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../index.html">Home</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="about.html">About Us</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="installer-network.html">Installer Network</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Tools</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="calculator.html">Savings Calculator</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="get-quote.html">Get 3 Free Quotes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Legal</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../legal/privacy.html">Privacy Policy</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="../legal/terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center" style="border-top: 1px solid #334155; padding-top: 2rem; font-size: 0.875rem;">
+                &copy; 2026 Site4Solar. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/tracking.js" defer></script>
+</body>
+
+</html>

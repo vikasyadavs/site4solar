@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) {
+            w[l] = w[l] || []; w[l].push({
+                'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+            }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                    'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f);
+        })(window, document, 'script', 'dataLayer', 'GTM-XXXXXXX');</script>
+    <!-- End Google Tag Manager -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Join Australia's highest-quality solar lead network. Grow your installation business with pre-qualified, exclusive suburb leads.">
+    <title>Partner With Us | Installer Network | Site4Solar</title>
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Partner With Us | Installer Network | Site4Solar">
+    <meta property="og:description"
+        content="Join Australia's highest-quality solar lead network. Grow your installation business.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://site4solar.com.au/pages/installer-network.html">
+    <meta property="og:image" content="https://site4solar.com.au/assets/images/hero-bg.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Internal Styles -->
+    <style>
+        /* =========================================
+           RESET & CORE VARIABLES
+           ========================================= */
+        :root {
+            /* Palette */
+            --primary: #10b981;
+            /* Emerald */
+            --primary-dark: #059669;
+            --secondary: #3b82f6;
+            /* Royal Blue */
+            --secondary-dark: #2563eb;
+            --accent: #f59e0b;
+
+            --b2b-primary: #1565c0;
+            /* Darker Corporate Blue for B2B */
+            --b2b-secondary: #0d47a1;
+
+            --bg-body: #f8fafc;
+            --bg-surface: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+
+            /* Spacing */
+            --container-padding: 1.5rem;
+            --max-width: 1200px;
+
+            /* Radius */
+            --radius-md: 12px;
+            --radius-lg: 16px;
+            --radius-full: 9999px;
+
+            /* Shadows */
+            --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+            --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.2s;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* =========================================
+           LAYOUT UTILITIES
+           ========================================= */
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 var(--container-padding);
+        }
+
+        .grid {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .flex {
+            display: flex;
+        }
+
+        .flex-col {
+            flex-direction: column;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .justify-between {
+            justify-content: space-between;
+        }
+
+        .justify-center {
+            justify-content: center;
+        }
+
+        .gap-md {
+            gap: 1.5rem;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* =========================================
+           COMPONENTS
+           ========================================= */
+        /* Buttons */
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.75rem 1.5rem;
+            border-radius: var(--radius-md);
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border: none;
+            font-size: 1rem;
+        }
+
+        .button-primary {
+            background: linear-gradient(135deg, var(--b2b-primary), var(--b2b-secondary));
+            color: white;
+            box-shadow: 0 4px 6px -1px rgba(21, 101, 192, 0.3);
+        }
+
+        .button-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 8px -1px rgba(21, 101, 192, 0.4);
+        }
+
+        .button-outline {
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+        }
+
+        .button-outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: white;
+        }
+
+        .button-full {
+            width: 100%;
+        }
+
+        .button-large {
+            padding: 1rem 2rem;
+            font-size: 1.125rem;
+            border-radius: var(--radius-full);
+        }
+
+        /* Inputs */
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 0.875rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            font-size: 1rem;
+            font-family: inherit;
+            transition: border-color 0.2s;
+            background: white;
+        }
+
+        input:focus,
+        textarea:focus,
+        select:focus {
+            outline: none;
+            border-color: var(--b2b-primary);
+            ring: 2px solid rgba(21, 101, 192, 0.1);
+        }
+
+        /* =========================================
+           SECTIONS
+           ========================================= */
+        /* Header */
+        .site-header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow-sm);
+            padding: 1rem 0;
+        }
+
+        .logo-flex {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--text-main);
+        }
+
+        .logo-img {
+            height: 40px;
+            width: auto;
+        }
+
+        .desktop-nav {
+            display: none;
+        }
+
+        .mobile-menu-btn {
+            display: block;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* B2B Hero */
+        .hero-b2b {
+            background: linear-gradient(135deg, var(--b2b-primary) 0%, var(--b2b-secondary) 100%);
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .hero-b2b h1 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+            font-weight: 800;
+        }
+
+        .hero-b2b p {
+            font-size: 1.125rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto 2.5rem;
+        }
+
+        /* Feature Cards */
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--b2b-primary);
+        }
+
+        .f-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        /* Process Flow */
+        .process-flow {
+            margin: 3rem 0;
+        }
+
+        .p-step {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+            text-align: center;
+            position: relative;
+        }
+
+        .p-num {
+            width: 40px;
+            height: 40px;
+            background: var(--b2b-primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin: 0 auto 1rem;
+        }
+
+        /* Pricing Models */
+        .price-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .price-header {
+            background: #f1f5f9;
+            padding: 1.5rem;
+            text-align: center;
+            font-weight: 700;
+            color: var(--b2b-primary);
+            font-size: 1.25rem;
+        }
+
+        .price-body {
+            padding: 2rem;
+            flex: 1;
+        }
+
+        .price-body li {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+        }
+
+        .price-body li::before {
+            content: '•';
+            color: var(--b2b-primary);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+            font-size: 1.25rem;
+            line-height: 1;
+        }
+
+        /* Form Section */
+        .partner-form-section {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            border-top: 6px solid var(--b2b-primary);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .form-hint {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            margin-top: 0.25rem;
+        }
+
+        .checkbox-group {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        /* Footer */
+        .site-footer {
+            background: #1e293b;
+            color: #94a3b8;
+            padding: 4rem 0 2rem;
+        }
+
+        .site-footer h3,
+        .site-footer h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+
+        .site-footer a:hover {
+            color: white;
+        }
+
+        /* =========================================
+           MEDIA QUERIES
+           ========================================= */
+
+        /* TABLET (>= 768px) */
+        @media (min-width: 768px) {
+
+            .grid-2,
+            .grid-3,
+            .grid-4,
+            .process-flow,
+            .pricing-grid,
+            .form-grid-2 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .grid-4 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .process-flow {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+
+            .pricing-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .desktop-nav {
+                display: flex;
+                gap: 2rem;
+                align-items: center;
+                font-weight: 500;
+                color: var(--text-muted);
+            }
+
+            .mobile-menu-btn {
+                display: none;
+            }
+
+            .partner-form-section {
+                padding: 3rem;
+            }
+        }
+
+        /* DESKTOP (>= 1024px) */
+        @media (min-width: 1024px) {
+            .grid-4 {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .process-flow {
+                grid-template-columns: repeat(4, 1fr);
+            }
+
+            .hero-b2b {
+                padding: 7rem 0;
+            }
+
+            .hero-b2b h1 {
+                font-size: 3.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0"
+            style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <header class="site-header">
+        <div class="container flex items-center justify-between">
+            <a href="../index.html" class="logo-flex">
+                <img src="../assets/images/logo.png" alt="Site4Solar Logo" class="logo-img">
+                Site4Solar
+                <span
+                    style="font-size:0.8rem; color:var(--text-muted); font-weight:400; align-self: flex-end; margin-bottom: 4px;">|
+                    Partners</span>
+            </a>
+            <button class="mobile-menu-btn">☰</button>
+            <nav class="desktop-nav">
+                <a href="about.html">About Us</a>
+                <a href="how-it-works.html">How Leads Work</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#apply" style="color: var(--primary); font-weight: 600;">Installer Login</a>
+                <a href="#apply" class="button button-primary">Apply to Join</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero-b2b">
+            <div class="container">
+                <h1>Grow Your Solar Business with High-Intent Leads</h1>
+                <p>Exclusive suburb matching. Pre-qualified homeowners. No lock-in contracts.</p>
+                <div class="flex gap-md justify-center" style="gap: 1rem; flex-wrap: wrap;">
+                    <a href="#apply" class="button button-primary button-large"
+                        style="background: white; color: var(--b2b-primary);">Become a Partner</a>
+                    <a href="#how-it-works" class="button button-outline button-large">See How it Works</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Join -->
+        <section class="why-join" style="padding: 5rem 0; background: #fafafa;">
+            <div class="container">
+                <h2 class="text-center" style="margin-bottom: 3rem; font-size: 2rem;">Why Top Installers Choose Us</h2>
+                <div class="grid grid-4">
+                    <div class="feature-card">
+                        <div class="f-icon">📍</div>
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--text-main);">Suburb Exclusive
+                        </h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Claim your local territory. We don't
+                            flood a suburb with 20 installers.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="f-icon">📊</div>
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--text-main);">Pre-Qualified
+                        </h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Leads have used our calculator and
+                            understand realistic costs.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="f-icon">🔥</div>
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--text-main);">Warm Leads Only
+                        </h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Customers explicitly request a quote.
+                            No cold data lists.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="f-icon">⚖️</div>
+                        <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: var(--text-main);">Fair Play</h3>
+                        <p style="color: var(--text-muted); font-size: 0.95rem;">Strict anti-reselling policy. One lead
+                            goes to a max of 3 partners.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eligibility -->
+        <section class="eligibility" style="background: white; padding: 4rem 0;">
+            <div class="container">
+                <div style="background: var(--bg-body); padding: 3rem; border-radius: var(--radius-lg);">
+                    <h2 class="text-center" style="margin-bottom: 2rem;">Who Can Join?</h2>
+                    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                        <div class="flex items-center" style="gap: 0.5rem; font-weight: 600;">✅ CEC Accredited Installer
+                        </div>
+                        <div class="flex items-center" style="gap: 0.5rem; font-weight: 600;">✅ Valid Australian ABN
+                        </div>
+                        <div class="flex items-center" style="gap: 0.5rem; font-weight: 600;">✅ Public Liability
+                            Insurance</div>
+                        <div class="flex items-center" style="gap: 0.5rem; font-weight: 600;">✅ Proven Track Record
+                        </div>
+                        <div class="flex items-center" style="gap: 0.5rem; font-weight: 600; color: #d32f2f;">❌ No Lead
+                            Resellers</div>
+                        <div class="flex items-center" style="gap: 0.5rem; font-weight: 600; color: #d32f2f;">❌ No
+                            Subcontractor Farming</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it Works -->
+        <section id="how-it-works" style="padding: 5rem 0; background: #fafafa;">
+            <div class="container">
+                <h2 class="text-center" style="margin-bottom: 3rem;">How Lead Flow Works</h2>
+                <div class="process-flow">
+                    <div class="p-step">
+                        <div class="p-num">1</div>
+                        <h3>Homeowner Enquiry</h3>
+                        <p style="color: var(--text-muted); margin-top: 0.5rem;">Customer uses our calculator and
+                            requests a quote for their suburb.</p>
+                    </div>
+                    <div class="p-step">
+                        <div class="p-num">2</div>
+                        <h3>System Matching</h3>
+                        <p style="color: var(--text-muted); margin-top: 0.5rem;">We verify the phone number and match to
+                            your service area.</p>
+                    </div>
+                    <div class="p-step">
+                        <div class="p-num">3</div>
+                        <h3>Instant Delivery</h3>
+                        <p style="color: var(--text-muted); margin-top: 0.5rem;">Lead details sent via SMS/Email or
+                            pushed to your CRM instantly.</p>
+                    </div>
+                    <div class="p-step">
+                        <div class="p-num">4</div>
+                        <h3>You Connect</h3>
+                        <p style="color: var(--text-muted); margin-top: 0.5rem;">You contact the warm lead to arrange a
+                            site inspection.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing -->
+        <section id="pricing" style="padding: 5rem 0; background: white;">
+            <div class="container">
+                <h2 class="text-center">Flexible Partnership Models</h2>
+                <p class="text-center text-muted" style="margin-bottom: 3rem;">We don't believe in one-size-fits-all.
+                    Choose what works for you.</p>
+
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <div class="price-header">Pay-Per-Lead</div>
+                        <div class="price-body">
+                            <p style="margin-bottom: 1rem;"><strong>Best for:</strong> Growing businesses wanting
+                                flexibility.</p>
+                            <ul>
+                                <li>Pay only for leads you receive</li>
+                                <li>No monthly fees</li>
+                                <li>Pause anytime</li>
+                                <li>Refunds for disconnected numbers</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="price-card">
+                        <div class="price-header">Suburb Exclusive</div>
+                        <div class="price-body">
+                            <p style="margin-bottom: 1rem;"><strong>Best for:</strong> Established installers dominating
+                                a region.</p>
+                            <ul>
+                                <li>Flat monthly fee</li>
+                                <li>Unlimited leads in your zip codes</li>
+                                <li>Priority branding on Suburb pages</li>
+                                <li>Waiting list may apply</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="price-card">
+                        <div class="price-header">Battery Special</div>
+                        <div class="price-body">
+                            <p style="margin-bottom: 1rem;"><strong>Best for:</strong> Battery-certified specialists.
+                            </p>
+                            <ul>
+                                <li>High-ticket battery retrofit leads</li>
+                                <li>Targeted to existing solar homes</li>
+                                <li>Higher intent, higher value</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Application Form -->
+        <section id="apply" style="background: linear-gradient(135deg, #e3f2fd 0%, #f5f7fa 100%); padding: 5rem 0;">
+            <div class="container">
+                <div class="partner-form-section">
+                    <h2 class="text-center" style="margin-bottom: 0.5rem; color: var(--text-main);">Installer
+                        Application</h2>
+                    <p class="text-center text-muted" style="margin-bottom: 2rem;">Join the network. We review all
+                        applications within 24 hours.</p>
+
+                    <form action="/submit-installer-app" method="POST">
+                        <div class="grid form-grid-2" style="gap: 1.5rem;">
+                            <div class="form-group">
+                                <label for="company"
+                                    style="font-weight: 600; display: block; margin-bottom: 0.5rem;">Company
+                                    Name</label>
+                                <input type="text" id="company" name="company" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="abn"
+                                    style="font-weight: 600; display: block; margin-bottom: 0.5rem;">ABN</label>
+                                <input type="text" id="abn" name="abn" required pattern="\d{11}"
+                                    placeholder="11 Digits">
+                                <div class="form-hint">Used to verify your business status.</div>
+                            </div>
+                        </div>
+
+                        <div class="grid form-grid-2" style="gap: 1.5rem; margin-top: 1.5rem;">
+                            <div class="form-group">
+                                <label for="contact"
+                                    style="font-weight: 600; display: block; margin-bottom: 0.5rem;">Contact
+                                    Person</label>
+                                <input type="text" id="contact" name="contact_person" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cec" style="font-weight: 600; display: block; margin-bottom: 0.5rem;">CEC
+                                    Accreditation Number</label>
+                                <input type="text" id="cec" name="cec_number" required placeholder="A1234567">
+                                <div class="form-hint">Must be current.</div>
+                            </div>
+                        </div>
+
+                        <div class="grid form-grid-2" style="gap: 1.5rem; margin-top: 1.5rem;">
+                            <div class="form-group">
+                                <label for="email"
+                                    style="font-weight: 600; display: block; margin-bottom: 0.5rem;">Business
+                                    Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="mobile"
+                                    style="font-weight: 600; display: block; margin-bottom: 0.5rem;">Mobile
+                                    Number</label>
+                                <input type="tel" id="mobile" name="mobile" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group" style="margin-top: 1.5rem;">
+                            <label for="suburbs"
+                                style="font-weight: 600; display: block; margin-bottom: 0.5rem;">Service Suburbs /
+                                Regions</label>
+                            <textarea id="suburbs" name="service_areas" rows="2"
+                                placeholder="e.g. Greater Sydney, Western Suburbs, Parramatta area..."></textarea>
+                        </div>
+
+                        <div class="grid form-grid-2" style="gap: 1.5rem; margin-top: 1.5rem;">
+                            <div class="form-group">
+                                <label style="font-weight: 600; display: block; margin-bottom: 0.5rem;">Services
+                                    Offered</label>
+                                <div class="checkbox-group">
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="srv-solar" name="services" value="solar" checked>
+                                        <label for="srv-solar" style="font-weight:400;">Solar PV</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="srv-battery" name="services" value="battery">
+                                        <label for="srv-battery" style="font-weight:400;">Battery Storage</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="volume"
+                                    style="font-weight: 600; display: block; margin-bottom: 0.5rem;">Desired Lead
+                                    Volume</label>
+                                <select id="volume" name="lead_volume">
+                                    <option value="1-10">Trial (1-10 leads/mo)</option>
+                                    <option value="10-50" selected>Growth (10-50 leads/mo)</option>
+                                    <option value="50+">Enterprise (50+ leads/mo)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 2rem;">
+                            <button type="submit" class="button button-primary button-full button-large">Submit
+                                Application</button>
+                            <p class="text-center text-muted" style="font-size: 0.85rem; margin-top: 1rem;">By applying,
+                                you agree to our Partner Code of Conduct. No payment required today.</p>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="trust-badges">
+                    <div class="trust-badge-item">🔒 Secure Data</div>
+                    <div class="trust-badge-item">⚡ High Intent</div>
+                    <div class="trust-badge-item">🤝 Verified Partners</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section style="background: white; padding: 4rem 0;">
+            <div class="container" style="max-width: 800px;">
+                <h2 class="text-center" style="margin-bottom: 3rem;">Partner FAQ</h2>
+
+                <div style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem;">
+                    <h3 style="font-size: 1.125rem; color: var(--b2b-primary); margin-bottom: 0.5rem;">How quickly do I
+                        start receiving leads?</h3>
+                    <p style="color: var(--text-muted);">Once your application is approved (usually within 24 hours) and
+                        your account is set up, you can start receiving leads immediately.</p>
+                </div>
+
+                <div style="margin-bottom: 1.5rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem;">
+                    <h3 style="font-size: 1.125rem; color: var(--b2b-primary); margin-bottom: 0.5rem;">What is your
+                        refund policy?</h3>
+                    <p style="color: var(--text-muted);">We offer a 100% credit for any invalid leads (e.g. disconnected
+                        phone number, out of service area). Just flag it in the dashboard within 48 hours.</p>
+                </div>
+
+                <div>
+                    <h3 style="font-size: 1.125rem; color: var(--b2b-primary); margin-bottom: 0.5rem;">Can I choose
+                        specific postcodes?</h3>
+                    <p style="color: var(--text-muted);">Yes. You can define your exact service territory by list of
+                        postcodes or radius from your HQ.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section style="text-align: center; padding: 5rem 0; background-color: var(--b2b-primary); color: white;">
+            <div class="container">
+                <h2 style="color: white; margin-bottom: 1rem;">Ready to Grow Your Solar Business?</h2>
+                <p style="opacity: 0.9; font-size: 1.25rem; margin-bottom: 2rem;">Join the network of Australia's most
+                    trusted installers.</p>
+                <a href="#apply" class="button button-large" style="background: white; color: var(--b2b-primary);">Apply
+                    Now</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="grid grid-4"
+                style="margin-bottom: 3rem; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+                <div>
+                    <h3 style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">Site4Solar</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.6;">Australia's independent voice for solar
+                        & battery comparisons.</p>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Discover</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../index.html">Home</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="about.html">About Us</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="installer-network.html">Installer Network</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Tools</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="calculator.html">Savings Calculator</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="get-quote.html">Get 3 Free Quotes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="font-size: 1rem; font-weight: 600;">Legal</h4>
+                    <ul>
+                        <li style="margin-bottom: 0.5rem;"><a href="../legal/privacy.html">Privacy Policy</a></li>
+                        <li style="margin-bottom: 0.5rem;"><a href="../legal/terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center" style="border-top: 1px solid #334155; padding-top: 2rem; font-size: 0.875rem;">
+                &copy; 2026 Site4Solar. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/tracking.js" defer></script>
+</body>
+
+</html>
